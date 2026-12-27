@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "kr.mathmckay.tarot",
+    "sha256_cert_fingerprints": ["CF:00:CE:62:A5:DF:F0:4C:E7:70:7A:1D:B0:19:02:03:36:65:63:FD:7F:D1:06:DA:12:D8:89:D6:B5:57:E8:F3"]
+  }
+}]
